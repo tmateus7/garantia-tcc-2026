@@ -19,44 +19,44 @@ Reallocating 'name_of_file' (item size: 1) to 15 items.
 Reallocating 'name_of_file' (item size: 1) to 22 items.
 A level-1 auxiliary file: appendix/apendice.aux
 Database file #1: bib/references.bib
-You've used 1 entry,
+You've used 3 entries,
             2371 wiz_defined-function locations,
-            588 strings with 4506 characters,
-and the built_in function-call counts, 836 in all, are:
-= -- 99
-> -- 3
-< -- 10
-+ -- 55
-- -- 1
-* -- 28
-:= -- 76
-add.period$ -- 3
-call.type$ -- 1
-change.case$ -- 7
+            597 strings with 4896 characters,
+and the built_in function-call counts, 3146 in all, are:
+= -- 407
+> -- 9
+< -- 30
++ -- 220
+- -- 3
+* -- 84
+:= -- 279
+add.period$ -- 9
+call.type$ -- 3
+change.case$ -- 21
 chr.to.int$ -- 0
-cite$ -- 1
-duplicate$ -- 115
-empty$ -- 31
-format.name$ -- 7
-if$ -- 183
+cite$ -- 3
+duplicate$ -- 455
+empty$ -- 91
+format.name$ -- 21
+if$ -- 712
 int.to.chr$ -- 0
 int.to.str$ -- 0
 missing$ -- 0
-newline$ -- 5
-num.names$ -- 5
-pop$ -- 14
+newline$ -- 9
+num.names$ -- 15
+pop$ -- 42
 preamble$ -- 1
-purify$ -- 1
+purify$ -- 3
 quote$ -- 0
-skip$ -- 58
+skip$ -- 227
 stack$ -- 0
-substring$ -- 49
-swap$ -- 69
+substring$ -- 202
+swap$ -- 262
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 5
+type$ -- 15
 warning$ -- 0
-while$ -- 6
+while$ -- 18
 width$ -- 0
-write$ -- 3
+write$ -- 5

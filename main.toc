@@ -31,10 +31,10 @@
 \contentsline {section}{\numberline {4.4}Diagrama de Atividades}{39}{section.4.4}%
 \contentsline {section}{\numberline {4.5}Diagrama de Banco de Dados}{40}{section.4.5}%
 \contentsline {section}{\numberline {4.6}Protótipos}{42}{section.4.6}%
-\contentsline {chapter}{\numberline {5}Desenvolvimento e Produto}{45}{chapter.5}%
-\contentsline {section}{\numberline {5.1}O que devo escrever aqui?}{45}{section.5.1}%
+\contentsline {chapter}{\numberline {5}Desenvolvimento e Produto}{46}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Configuração do Ambiente de Desenvolvimento}{46}{section.5.1}%
 \contentsline {chapter}{\numberline {6}Conclusão}{47}{chapter.6}%
-\contentsline {chapter}{Referências}{48}{chapter*.34}%
-\contentsline {chapter}{Apêndice}{49}{section*.35}%
+\contentsline {chapter}{Referências}{48}{chapter*.41}%
+\contentsline {chapter}{Apêndice}{49}{section*.42}%
 \contentsline {chapter}{\numberline {A}Título do Apêndice}{50}{appendix.A}%
 \contentsline {section}{\numberline {A.1}Seção I}{50}{appendix.A.1}%

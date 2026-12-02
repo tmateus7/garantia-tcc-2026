@@ -1,17 +1,17 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.9.16)  29 OCT 2026 15:34
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.2)  2 DEC 2026 15:21
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
 **./main.tex
 (main.tex
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-08-10>
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
 (ifgtcc.cls
 Document Class: ifgtcc 
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/base\book.cls
-Document Class: book 2025/01/22 v1.4n Standard LaTeX document class
+Document Class: book 2026-06-04 v1.4n Standard LaTeX document class
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/base\bk12.clo
-File: bk12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+File: bk12.clo 2026-06-04 v1.4n Standard LaTeX file (size option)
 )
 \c@part=\count276
 \c@chapter=\count277
@@ -27,12 +27,12 @@ File: bk12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 \bibindent=\dimen150
 )
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
-Package: amsmath 2026/05/19 v2.18d AMS math features
+Package: amsmath 2026-08-26 v2.18e AMS math features
 \@mathmargin=\skip51
 
 For additional information on amsmath, use the `?' option.
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
-Package: amstext 2024/11/17 v2.01 AMS text
+Package: amstext 2026/06/26 v2.01 AMS text
 
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
@@ -50,28 +50,28 @@ Package: amsopn 2022/04/08 v2.04 operator names
 LaTeX Info: Redefining \frac on input line 233.
 \uproot@=\count286
 \leftroot@=\count287
-LaTeX Info: Redefining \overline on input line 398.
-LaTeX Info: Redefining \colon on input line 409.
+LaTeX Info: Redefining \overline on input line 370.
+LaTeX Info: Redefining \colon on input line 381.
 \classnum@=\count288
 \DOTSCASE@=\count289
-LaTeX Info: Redefining \ldots on input line 495.
-LaTeX Info: Redefining \dots on input line 498.
-LaTeX Info: Redefining \cdots on input line 619.
+LaTeX Info: Redefining \ldots on input line 467.
+LaTeX Info: Redefining \dots on input line 470.
+LaTeX Info: Redefining \cdots on input line 591.
 \Mathstrutbox@=\box53
 \strutbox@=\box54
-LaTeX Info: Redefining \big on input line 721.
-LaTeX Info: Redefining \Big on input line 722.
-LaTeX Info: Redefining \bigg on input line 723.
-LaTeX Info: Redefining \Bigg on input line 724.
+LaTeX Info: Redefining \big on input line 693.
+LaTeX Info: Redefining \Big on input line 694.
+LaTeX Info: Redefining \bigg on input line 695.
+LaTeX Info: Redefining \Bigg on input line 696.
 \big@size=\dimen153
-LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
-LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+LaTeX Font Info:    Redeclaring font encoding OML on input line 714.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 715.
 \macc@depth=\count290
-LaTeX Info: Redefining \bmod on input line 904.
-LaTeX Info: Redefining \pmod on input line 909.
-LaTeX Info: Redefining \smash on input line 939.
-LaTeX Info: Redefining \relbar on input line 969.
-LaTeX Info: Redefining \Relbar on input line 970.
+LaTeX Info: Redefining \bmod on input line 876.
+LaTeX Info: Redefining \pmod on input line 881.
+LaTeX Info: Redefining \smash on input line 911.
+LaTeX Info: Redefining \relbar on input line 941.
+LaTeX Info: Redefining \Relbar on input line 942.
 \c@MaxMatrixCols=\count291
 \dotsspace@=\muskip17
 \c@parentequation=\count292
@@ -91,8 +91,8 @@ LaTeX Info: Redefining \Relbar on input line 970.
 \multlinegap=\skip52
 \multlinetaggap=\skip53
 \mathdisplay@stack=\toks21
-LaTeX Info: Redefining \[ on input line 2965.
-LaTeX Info: Redefining \] on input line 2966.
+LaTeX Info: Redefining \[ on input line 2937.
+LaTeX Info: Redefining \] on input line 2938.
 )
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
@@ -131,7 +131,7 @@ LaTeX Info: Redefining \addtolength on input line 87.
 \calc@Cskip=\skip59
 )
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
-Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+Package: ifthen 2026-06-01 v1.1e Standard LaTeX ifthen package (DPC)
 )
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
 Package: inputenc 2024/02/08 v1.3d Input encoding file
@@ -153,7 +153,7 @@ Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 Package: colortbl 2026/05/01 v1.0l Color table columns (DPC)
 
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
-Package: array 2026/02/24 v2.7b Tabular extension package (FMi)
+Package: array 2026/06/26 v2.7b Tabular extension package (FMi)
 \col@sep=\dimen162
 \ar@mcellbox=\box55
 \extrarowheight=\dimen163
@@ -182,7 +182,7 @@ new hooks used!!
 Package: xspace 2014/10/28 v1.13 Space after command names (DPC,MH)
 )
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
-Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
 )
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\mathptmx.sty
 Package: mathptmx 2020/03/25 PSNFSS-v9.3 Times w/ Math, improved (SPQR, WaS) 
@@ -224,7 +224,7 @@ LaTeX Info: Redefining \hbar on input line 50.
 Package: helvet 2020/03/25 PSNFSS-v9.3 (WaS) 
 
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
-Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
+Package: keyval 2026-06-01 v1.15 key=value parser (DPC)
 \KV@toks@=\toks31
 ))
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\courier.sty
@@ -283,12 +283,12 @@ Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 ) (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.sty
 Package: setspace 2022/12/04 v6.7b set line spacing
 ) (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
-Package: geometry 2026/03/07 v6.0 Page Geometry
+Package: geometry 2026/11/15 v6.2 Page Geometry
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
-Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+Package: ifvtex 2026/10/27 v1.7 ifvtex compatibility package
 
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
-Package: iftex 2024/12/12 v1.0g TeX engine tests
+Package: iftex 2026/11/17 v1.0h TeX engine tests
 ))
 \Gm@cnth=\count306
 \Gm@cntv=\count307
@@ -325,8 +325,8 @@ Package: quotchap 2020/11/13 v1.3 Decorative Chapter Headings with Quotes
 \@quotebox=\box61
 )
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/tocbibind\tocbibind.sty
-Package: tocbibind 2026/06/01 v1.5l extra ToC listings
-Package tocbibind Info: The document has chapter divisions on input line 50.
+Package: tocbibind 2026/10/31 v1.5n extra ToC listings
+Package tocbibind Info: The document has chapter divisions on input line 51.
 
 Package tocbibind Note: Using chapter style headings, unless overridden.
 
@@ -388,7 +388,7 @@ File: listings.cfg 2025/11/14 1.11b listings configuration
 ))
 Package: listings 2025/11/14 1.11b (Carsten Heinz)
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
-Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+Package: graphicx 2026-06-26 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
 
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
 Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
@@ -405,23 +405,23 @@ Package graphics Info: Driver file: pdftex.def on input line 106.
 \Gin@req@height=\dimen184
 \Gin@req@width=\dimen185
 ) (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
-Package: babel 2026/09/09 v26.12 The multilingual framework for LuaLaTeX, pdfLa
+Package: babel 2026/11/10 v26.16 The multilingual framework for LuaLaTeX, pdfLa
 TeX and XeLaTeX
 \babel@savecnt=\count321
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
-ne 2095.
+ne 2100.
 LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
-ne 2097.
+ne 2102.
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
-e 2099.
+e 2104.
 LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
-e 2100.
+e 2105.
 LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
-on input line 2101.
+on input line 2106.
 LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
-on input line 2103.
+on input line 2108.
 LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
-on input line 2128.
+on input line 2133.
 \U@D=\dimen186
 \l@unhyphenated=\language79
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
@@ -429,7 +429,7 @@ on input line 2128.
 \bbl@dirlevel=\count322
 Package babel Info: Configuration files are deprecated, as
 (babel)             they can break document portability.
-(babel)             Reported on input line 4331.
+(babel)             Reported on input line 4357.
 
 *************************************
 * Local config file bblopts.cfg used
@@ -445,10 +445,10 @@ babel-brazil.tex)
 
 Package babel Warning: Name 'brazil' is deprecated.
 (babel)                Use 'brazilian' instead.
-(babel)                Reported on input line 4459.
+(babel)                Reported on input line 4485.
 
 Package babel Info: Importing font and identification data for 'brazil'
-(babel)             from babel-pt-BR.ini. Reported on input line 4459.
+(babel)             from babel-pt-BR.ini. Reported on input line 4485.
 
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/babel-portuges\brazilia
 n.ldf
@@ -458,7 +458,7 @@ Package babel Info: Hyphen rules for 'brazil' set to \l@portuguese
 Package babel Info: Making " an active character on input line 132.
 )
 Package babel Info: Importing font and identification data for 'portuguese'
-(babel)             from babel-pt.ini. Reported on input line 4459.
+(babel)             from babel-pt.ini. Reported on input line 4485.
 
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/babel-portuges\portugue
 se.ldf
@@ -646,11 +646,11 @@ Package caption Info: subfigure package is loaded.
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/l3keys2e\l3k
 eys2e.sty
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
-Package: expl3 2026-08-10 L3 programming layer (loader) 
+Package: expl3 2026-09-09 L3 programming layer (loader) 
 
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\l3backend-pdft
 ex.def
-File: l3backend-pdftex.def 2026-08-10 L3 backend support: PDF output (pdfTeX)
+File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count348
 ))
 Package: l3keys2e 2025-10-09 LaTeX2e option processing using LaTeX3 keys
@@ -674,7 +674,7 @@ LaTeX Warning: Command \underline  has changed.
                Check if current package is valid.
 
 ) (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
-Package: longtable 2026-01-28 v4.27 Multi-page Table package (DPC)
+Package: longtable 2026-10-05 v4.28 Multi-page Table package (DPC)
 \LTleft=\skip93
 \LTright=\skip94
 \LTpre=\skip95
@@ -755,7 +755,7 @@ Package: varwidth 2009/03/30 ver 0.92;  Variable-width minipages
 )
 ==> First Aid for varwidth.sty applied!
 ) (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
-Package: hyperref 2026-06-17 v7.01r Hypertext links for LaTeX
+Package: hyperref 2026-11-03 v7.01t Hypertext links for LaTeX
 
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
@@ -773,7 +773,7 @@ Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 )
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
 .sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+Package: pdftexcmds 2026-10-28 v0.34 Utility functions of pdfTeX for LuaTeX (HO
 )
 
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
@@ -787,18 +787,18 @@ Package pdftexcmds Info: \pdfdraftmode found.
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
 )
-(C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
-Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
+(C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/nameref\nameref.sty
+Package: nameref 2026-11-03 v2.60 Cross-referencing by name of section
 
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
 )
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
 lestring.sty
-Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+Package: gettitlestring 2026/10/27 v1.6a Cleanup title references (HO)
 
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
-Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+Package: kvoptions 2026-10-27 v3.17 Key value format for package options (HO)
 ))
 \c@section@level=\count361
 )
@@ -811,7 +811,7 @@ Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
 \Hy@linkcounter=\count362
 \Hy@pagecounter=\count363
  (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
-File: pd1enc.def 2026-06-17 v7.01r Hyperref: PDFDocEncoding definition (HO)
+File: pd1enc.def 2026-11-03 v7.01t Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
 ... no UTF-8 mapping file for font encoding PD1
 ) (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
@@ -819,7 +819,7 @@ Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
 \Hy@SavedSpaceFactor=\count364
  (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
-File: puenc.def 2026-06-17 v7.01r Hyperref: PDF Unicode definition (HO)
+File: puenc.def 2026-11-03 v7.01t Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
 ... no UTF-8 mapping file for font encoding PU
 )
@@ -862,7 +862,7 @@ Package hyperref Info: PDF/A mode OFF on input line 6121.
 Package hyperref Info: Driver (autodetected): hpdftex.
 
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
-File: hpdftex.def 2026-06-17 v7.01r Hyperref driver for pdfTeX
+File: hpdftex.def 2026-11-03 v7.01t Hyperref driver for pdfTeX
 \Fld@listcount=\count370
 \c@bookmark@seq@number=\count371
 
@@ -892,9 +892,6 @@ Package babel Info: 'portuguese' activates 'portuges' shorthands.
 (text/3_Metodo.aux) (text/4_Analise.aux
 
 LaTeX Warning: Label `tab:uc12' multiply defined.
-
-
-LaTeX Warning: Label `tab:uc13' multiply defined.
 
 
 LaTeX Warning: Label `tab:uc14' multiply defined.
@@ -1035,7 +1032,7 @@ Package hyperref Info: Link coloring ON on input line 146.
 \openout4 = `main.out'.
 
 Package babel Info: Main language set to 'portuguese'.
-<images/ifgvertical.png, id=163, 450.9648pt x 547.3248pt>
+<images/ifgvertical.png, id=159, 450.9648pt x 547.3248pt>
 File: images/ifgvertical.png Graphic file (type png)
 <use images/ifgvertical.png>
 Package pdftex.def Info: images/ifgvertical.png  used on input line 150.
@@ -1184,11 +1181,24 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 
 ]
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10.95> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 19.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <8> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 19.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <6> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 16.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 19.
+
+Underfull \hbox (badness 10000) in paragraph at lines 21--21
+[]|\T1/ptm/b/n/10.95 (+20) Storebrasil SCAT
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 21--21
+[]|\T1/ptm/b/n/10.95 (+20) Sistema Pro-
+ []
+
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <5> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 16.
-)
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 36.
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 15.73112pt, for example:
@@ -1196,7 +1206,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.73112pt}.
 
-[11]
+[11])
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 15.73112pt, for example:
@@ -1302,7 +1312,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-3.73112pt}.
 
 [19]
-<img/diagramacasos.png, id=371, 588.2778pt x 919.2744pt>
+<img/diagramacasos.png, id=382, 588.2778pt x 919.2744pt>
 File: img/diagramacasos.png Graphic file (type png)
 <use img/diagramacasos.png>
 Package pdftex.def Info: img/diagramacasos.png  used on input line 248.
@@ -1457,12 +1467,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-3.73112pt}.
 
 [37]
-<img/diagramaatividade.png, id=449, 711.1368pt x 861.4584pt>
-File: img/diagramaatividade.png Graphic file (type png)
-<use img/diagramaatividade.png>
-Package pdftex.def Info: img/diagramaatividade.png  used on input line 764.
-(pdftex.def)             Requested size: 432.48051pt x 523.89835pt.
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 15.73112pt, for example:
@@ -1471,11 +1475,11 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-3.73112pt}.
 
 [38]
-<img/diagramaatividade2.png, id=454, 956.1321pt x 847.0044pt>
-File: img/diagramaatividade2.png Graphic file (type png)
-<use img/diagramaatividade2.png>
-Package pdftex.def Info: img/diagramaatividade2.png  used on input line 773.
-(pdftex.def)             Requested size: 455.24411pt x 403.27473pt.
+<img/diagramaatividade.png, id=465, 711.1368pt x 861.4584pt>
+File: img/diagramaatividade.png Graphic file (type png)
+<use img/diagramaatividade.png>
+Package pdftex.def Info: img/diagramaatividade.png  used on input line 769.
+(pdftex.def)             Requested size: 400.61703pt x 485.30527pt.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1485,11 +1489,16 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-3.73112pt}.
 
 [39 <./img/diagramaatividade.png>]
-<img/diagramabd.png, id=461, 941.6781pt x 811.5921pt>
+<img/diagramaatividade2.png, id=473, 956.1321pt x 847.0044pt>
+File: img/diagramaatividade2.png Graphic file (type png)
+<use img/diagramaatividade2.png>
+Package pdftex.def Info: img/diagramaatividade2.png  used on input line 780.
+(pdftex.def)             Requested size: 432.48051pt x 383.11293pt.
+<img/diagramabd.png, id=475, 941.6781pt x 811.5921pt>
 File: img/diagramabd.png Graphic file (type png)
 <use img/diagramabd.png>
-Package pdftex.def Info: img/diagramabd.png  used on input line 784.
-(pdftex.def)             Requested size: 432.48051pt x 372.74246pt.
+Package pdftex.def Info: img/diagramabd.png  used on input line 791.
+(pdftex.def)             Requested size: 455.24411pt x 392.35854pt.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1507,15 +1516,24 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-3.73112pt}.
 
 [41 <./img/diagramabd.png>]
-<img/prototipos/dashboard.png, id=472, 1204.5pt x 634.37pt>
+<img/prototipos/dashboard.png, id=488, 1204.5pt x 634.37pt>
 File: img/prototipos/dashboard.png Graphic file (type png)
 <use img/prototipos/dashboard.png>
-Package pdftex.def Info: img/prototipos/dashboard.png  used on input line 825.
+Package pdftex.def Info: img/prototipos/dashboard.png  used on input line 831.
 (pdftex.def)             Requested size: 455.24411pt x 239.76602pt.
-<img/prototipos/clientes.png, id=473, 1204.5pt x 714.67pt>
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 15.73112pt, for example:
+(fancyhdr)                \setlength{\headheight}{15.73112pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-3.73112pt}.
+
+[42]
+<img/prototipos/clientes.png, id=496, 1204.5pt x 714.67pt>
 File: img/prototipos/clientes.png Graphic file (type png)
 <use img/prototipos/clientes.png>
-Package pdftex.def Info: img/prototipos/clientes.png  used on input line 835.
+Package pdftex.def Info: img/prototipos/clientes.png  used on input line 841.
 (pdftex.def)             Requested size: 455.24411pt x 270.11615pt.
 
 
@@ -1525,17 +1543,17 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.73112pt}.
 
-[42 <./img/prototipos/dashboard.png>]
-<img/prototipos/produtos.png, id=480, 1204.5pt x 714.67pt>
+[43 <./img/prototipos/dashboard.png> <./img/prototipos/clientes.png>]
+<img/prototipos/produtos.png, id=505, 1204.5pt x 714.67pt>
 File: img/prototipos/produtos.png Graphic file (type png)
 <use img/prototipos/produtos.png>
-Package pdftex.def Info: img/prototipos/produtos.png  used on input line 845.
+Package pdftex.def Info: img/prototipos/produtos.png  used on input line 851.
 (pdftex.def)             Requested size: 455.24411pt x 270.11615pt.
-<img/prototipos/acionamentos.png, id=481, 1204.5pt x 734.745pt>
+<img/prototipos/acionamentos.png, id=507, 1204.5pt x 734.745pt>
 File: img/prototipos/acionamentos.png Graphic file (type png)
 <use img/prototipos/acionamentos.png>
-Package pdftex.def Info: img/prototipos/acionamentos.png  used on input line 85
-5.
+Package pdftex.def Info: img/prototipos/acionamentos.png  used on input line 86
+1.
 (pdftex.def)             Requested size: 455.24411pt x 277.70367pt.
 
 
@@ -1545,11 +1563,11 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.73112pt}.
 
-[43 <./img/prototipos/clientes.png> <./img/prototipos/produtos.png>]
-<img/prototipos/usuarios.png, id=488, 1204.5pt x 634.37pt>
+[44 <./img/prototipos/produtos.png>]
+<img/prototipos/usuarios.png, id=516, 1204.5pt x 634.37pt>
 File: img/prototipos/usuarios.png Graphic file (type png)
 <use img/prototipos/usuarios.png>
-Package pdftex.def Info: img/prototipos/usuarios.png  used on input line 865.
+Package pdftex.def Info: img/prototipos/usuarios.png  used on input line 871.
 (pdftex.def)             Requested size: 455.24411pt x 239.76602pt.
 )
 
@@ -1559,12 +1577,20 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.73112pt}.
 
-[44 <./img/prototipos/acionamentos.png> <./img/prototipos/usuarios.png>]
+[45 <./img/prototipos/acionamentos.png> <./img/prototipos/usuarios.png>]
 \openout2 = `text/5_Produto.aux'.
 
 
 (text/5_Produto.tex
 Cap\'{\i }tulo 5.
+
+Overfull \hbox (27.47435pt too wide) in paragraph at lines 11--12
+[]\T1/ptm/b/n/12 (-20) Banco de Da-dos (\T1/pcr/b/n/12 postgres\T1/ptm/b/n/12 (
+-20) ): \T1/ptm/m/n/12 (-20) con-tai-ner uti-li-zando a ima-gem \T1/pcr/m/n/12 
+postgres:16-alpine\T1/ptm/m/n/12 (-20) ,
+ []
+
+)
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -1572,26 +1598,12 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[45
+[46
 
 
 
 
 ]
-<img/scrum.PNG, id=508, 267.49937pt x 164.615pt>
-File: img/scrum.PNG Graphic file (type png)
-<use img/scrum.PNG>
-Package pdftex.def Info: img/scrum.PNG  used on input line 56.
-(pdftex.def)             Requested size: 455.24411pt x 280.18088pt.
-)
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 15.73112pt, for example:
-(fancyhdr)                \setlength{\headheight}{15.73112pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-3.73112pt}.
-
-[46 <./img/scrum.PNG>]
 \openout2 = `text/6_Conclusao.aux'.
 
  (text/6_Conclusao.tex
@@ -1610,8 +1622,8 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 
 ] (main.bbl
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 5
-.
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 1
+1.
 
 (C:\Users\t_mat\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
@@ -1657,8 +1669,8 @@ enddocument/afterlastpage (AED): lastpage setting LastPage.
 (text/3_Metodo.aux) (text/4_Analise.aux) (text/5_Produto.aux)
 (text/6_Conclusao.aux) (appendix/apendice.aux))
  ***********
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-08-10>
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
  ***********
 
 
@@ -1667,57 +1679,32 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 LaTeX Warning: There were multiply-defined labels.
 
-
-Package rerunfilecheck Warning: File `main.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `main.out':
-(rerunfilecheck)             Before: 6D41EB9C3D57ECBA92503913CE125D1B;7754
-(rerunfilecheck)             After:  FA8487B304B097D2EB0854E95DEBFF59;7477.
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: 8A1BA29EA52CE9EC76625B465FE2E5E8;7573.
  ) 
 Here is how much of TeX's memory you used:
- 24392 strings out of 467441
- 406361 string characters out of 5407591
- 967600 words of memory out of 5000000
- 52714 multiletter control sequences out of 15000+600000
- 710136 words of font info for 337 fonts, out of 8000000 for 9000
+ 24550 strings out of 467310
+ 408503 string characters out of 5402814
+ 973187 words of memory out of 5000000
+ 52942 multiletter control sequences out of 15000+600000
+ 724228 words of font info for 390 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 74i,13n,86p,1438b,717s stack positions out of 10000i,1000n,20000p,200000b,200000s
-
-pdfTeX warning (dest): name{table.caption.25} has been referenced but does not 
-exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{figure.caption.34} has been referenced but does not
- exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{section*.36} has been referenced but does not exist
-, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{chapter*.35} has been referenced but does not exist
-, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{subsection.4.3.18} has been referenced but does not
- exist, replaced by a fixed one
-
- <C:\Users\t_mat\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm10
-95.pk><C:/Users/t_mat/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts
-/cm/cmsy10.pfb><C:/Users/t_mat/AppData/Local/Programs/MiKTeX/fonts/type1/public
-/amsfonts/symbols/msam10.pfb><C:/Users/t_mat/AppData/Local/Programs/MiKTeX/font
-s/type1/urw/courier/ucrr8a.pfb><C:/Users/t_mat/AppData/Local/Programs/MiKTeX/fo
-nts/type1/urw/ncntrsbk/uncb8a.pfb><C:/Users/t_mat/AppData/Local/Programs/MiKTeX
-/fonts/type1/urw/times/utmb8a.pfb><C:/Users/t_mat/AppData/Local/Programs/MiKTeX
-/fonts/type1/urw/times/utmbi8a.pfb><C:/Users/t_mat/AppData/Local/Programs/MiKTe
-X/fonts/type1/urw/times/utmr8a.pfb><C:/Users/t_mat/AppData/Local/Programs/MiKTe
-X/fonts/type1/urw/times/utmr8a.pfb><C:/Users/t_mat/AppData/Local/Programs/MiKTe
-X/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (51 pages, 4066017 bytes).
+ 74i,13n,86p,1293b,710s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\t_mat\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm
+1095.pk><C:/Users/t_mat/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
+ts/cm/cmsy10.pfb><C:/Users/t_mat/AppData/Local/Programs/MiKTeX/fonts/type1/publ
+ic/amsfonts/symbols/msam10.pfb><C:/Users/t_mat/AppData/Local/Programs/MiKTeX/fo
+nts/type1/urw/courier/ucrb8a.pfb><C:/Users/t_mat/AppData/Local/Programs/MiKTeX/
+fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/t_mat/AppData/Local/Programs/MiKTe
+X/fonts/type1/urw/ncntrsbk/uncb8a.pfb><C:/Users/t_mat/AppData/Local/Programs/Mi
+KTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/t_mat/AppData/Local/Programs/Mi
+KTeX/fonts/type1/urw/times/utmbi8a.pfb><C:/Users/t_mat/AppData/Local/Programs/M
+iKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/t_mat/AppData/Local/Programs/M
+iKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/t_mat/AppData/Local/Programs/M
+iKTeX/fonts/type1/urw/times/utmri8a.pfb>
+Output written on main.pdf (51 pages, 4024357 bytes).
 PDF statistics:
- 635 PDF objects out of 1000 (max. 8388607)
- 130 named destinations out of 1000 (max. 500000)
- 94584 words of extra memory for PDF output out of 106986 (max. 10000000)
+ 653 PDF objects out of 1000 (max. 8388607)
+ 133 named destinations out of 1000 (max. 500000)
+ 110443 words of extra memory for PDF output out of 128383 (max. 10000000)
 

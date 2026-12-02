@@ -240,7 +240,7 @@ Cada aviso de vencimento de garantia deve ser disparado uma única vez por regra
 
 \section{Casos de Uso}
 
-Aqui está a figura desmotrando casos de uso do sistema:
+O Diagrama de Casos de Uso, ilustrado na \refFig{fig:casos_de_uso}, sintetiza as interações entre os quatro atores identificados no domínio do sistema e as respectivas funcionalidades ofertadas pela plataforma. O ator \textbf{Visitante} representa o usuário não autenticado responsável pelo cadastro inicial da empresa e pela autenticação na plataforma. O \textbf{Operador} concentra as rotinas operacionais do dia a dia, como manutenção de clientes e produtos, registro de vendas com cálculo automático de garantias e gestão dos acionamentos. O \textbf{Administrador}, além de herdar as permissões do Operador, possui acesso exclusivo ao gerenciamento de usuários da própria empresa e à configuração das credenciais da API do WhatsApp. Por fim, o \textbf{Cliente Final} interage de forma externa por meio do bot de autoatendimento.
 
 \begin{figure}[H]
 	\centering
@@ -251,7 +251,7 @@ Aqui está a figura desmotrando casos de uso do sistema:
 
 \section{Especificação de Casos de Uso}
 
-Aqui está o detalhamento dos Casos de Usos:
+A seguir, são apresentadas as especificações detalhadas dos casos de uso do sistema, contemplando os atores envolvidos, os requisitos funcionais e regras de negócio associados, as pré-condições, pós-condições, o fluxo principal de execução e os respectivos fluxos alternativos e de exceção.
 
 \subsection{UC01 – Cadastrar Empresa}
 
@@ -617,11 +617,11 @@ Aqui está o detalhamento dos Casos de Usos:
 
 \begin{table}[H]
 	\centering
-	\caption{Especificação do Caso de Uso UC14 – Acompanhar Solicitação de Garantia}
+	\caption{Especificação do Caso de Uso UC13 – Acompanhar Solicitação de Garantia}
 	\label{tab:uc14}
 	\begin{tabular}{|p{3.5cm}|p{11.5cm}|}
 		\hline
-		\textbf{Nome} & UC14 - Acompanhar Solicitação de Garantia \\ \hline
+		\textbf{Nome} & UC13 - Acompanhar Solicitação de Garantia \\ \hline
 		\textbf{Atores} & Cliente Final (usuário não autenticado) \\ \hline
 		\textbf{Requisitos Associados} & RF15, RF23, RNF04 \\ \hline
 		\textbf{Pré-condições} & Solicitação de garantia previamente aberta e link com token único gerado. \\ \hline
@@ -642,11 +642,11 @@ Aqui está o detalhamento dos Casos de Usos:
 
 \begin{table}[H]
 	\centering
-	\caption{Especificação do Caso de Uso UC12 – Configurar Integração WhatsApp}
+	\caption{Especificação do Caso de Uso UC14 – Configurar Integração WhatsApp}
 	\label{tab:uc12}
 	\begin{tabular}{|p{3.5cm}|p{11.5cm}|}
 		\hline
-		\textbf{Nome} & UC12 - Configurar Integração WhatsApp \\ \hline
+		\textbf{Nome} & UC14 - Configurar Integração WhatsApp \\ \hline
 		\textbf{Atores} & Administrador \\ \hline
 		\textbf{Requisitos Associados} & RF20, RNF03 \\ \hline
 		\textbf{Pré-condições} & Usuário autenticado com perfil Administrador. \\ \hline
@@ -669,11 +669,11 @@ Aqui está o detalhamento dos Casos de Usos:
 
 \begin{table}[H]
 	\centering
-	\caption{Especificação do Caso de Uso UC13 – Enviar Notificação via WhatsApp}
+	\caption{Especificação do Caso de Uso UC15 – Enviar Notificação via WhatsApp}
 	\label{tab:uc13}
 	\begin{tabular}{|p{3.5cm}|p{11.5cm}|}
 		\hline
-		\textbf{Nome} & UC13 - Enviar Notificação via WhatsApp \\ \hline
+		\textbf{Nome} & UC15 - Enviar Notificação via WhatsApp \\ \hline
 		\textbf{Atores} & Sistema (incluído por UC08 e UC09 ou acionado por rotina interna de vencimento) \\ \hline
 		\textbf{Requisitos Associados} & RF13, RF21, RNF06, RNF07, RN10, RN11 \\ \hline
 		\textbf{Pré-condições} & Integração configurada na empresa; evento disparado por abertura/mudança de status de chamado ou verificação automática de prazos de vencimento. \\ \hline
@@ -698,11 +698,11 @@ Aqui está o detalhamento dos Casos de Usos:
 \subsection{UC16 – Interagir com Bot de Autoatendimento}
 \begin{table}[H]
 	\centering
-	\caption{Especificação do Caso de Uso UC14 – Interagir com Bot de Autoatendimento}
+	\caption{Especificação do Caso de Uso UC16 – Interagir com Bot de Autoatendimento}
 	\label{tab:uc14}
 	\begin{tabular}{|p{3.5cm}|p{11.5cm}|}
 		\hline
-		\textbf{Nome} & UC14 - Interagir com Bot de Autoatendimento \\ \hline
+		\textbf{Nome} & UC16- Interagir com Bot de Autoatendimento \\ \hline
 		\textbf{Atores} & Cliente Final \\ \hline
 		\textbf{Requisitos Associados} & RF15, RF22, RF24, RNF07, RNF08, RN10 \\ \hline
 		\textbf{Pré-condições} & Integração de webhook ativa na empresa; cliente enviar mensagem para o número de WhatsApp da loja. \\ \hline
@@ -729,11 +729,11 @@ Aqui está o detalhamento dos Casos de Usos:
 
 \begin{table}[H]
 	\centering
-	\caption{Especificação do Caso de Uso UC15 – Acionar Garantia via WhatsApp}
+	\caption{Especificação do Caso de Uso UC17 – Acionar Garantia via WhatsApp}
 	\label{tab:uc15}
 	\begin{tabular}{|p{3.5cm}|p{11.5cm}|}
 		\hline
-		\textbf{Nome} & UC15 - Acionar Garantia via WhatsApp \\ \hline
+		\textbf{Nome} & UC17 - Acionar Garantia via WhatsApp \\ \hline
 		\textbf{Atores} & Cliente Final \\ \hline
 		\textbf{Requisitos Associados} & RF12, RF14, RF16, RF23, RNF07, RNF08, RN04, RN10 \\ \hline
 		\textbf{Pré-condições} & Cliente em sessão ativa no WhatsApp e possuir venda previamente registrada na empresa. \\ \hline
@@ -755,33 +755,40 @@ Aqui está o detalhamento dos Casos de Usos:
 	\end{tabular}
 \end{table}
 
+
 \section{Diagrama de Atividades}
 
-Aqui está o diagrama de atividades, os diagramas foi elaborado utilizando a ferramenta draw.io
+Para detalhar o comportamento dinâmico dos fluxos críticos do sistema, foram elaborados diagramas de atividades utilizando a ferramenta \textit{draw.io}.
+
+\subsection*{Registro de Venda}
+
+A \refFig{fig:diagrama_atividade} ilustra o fluxo de Registro de Venda (UC06). O processo inicia-se com o preenchimento dos dados da venda e dos itens pelo operador, seguido pela validação dos vínculos pelo sistema, que calcula automaticamente as garantias legal, contratual e, quando contratada, estendida, persistindo a operação e exibindo os prazos de vigência.
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.95\textwidth]{img/diagramaatividade.png}
+	\includegraphics[width=0.88\textwidth]{img/diagramaatividade.png}
 	\caption{Diagrama de Atividades do Fluxo de Registro de Venda (UC06)}
 	\label{fig:diagrama_atividade}
 \end{figure}
 
-A Figura 4.3 ilustra o diagrama de atividades correspondente ao acionamento de garantia pelo cliente final via WhatsApp. O fluxo inicia-se com a interação do usuário no canal de autoatendimento, onde o sistema valida a vigência das garantias e registra a solicitação de forma automatizada.
+\subsection*{Acionar Garantia via WhatsApp}
+
+A \refFig{fig:diagrama_atividade2} apresenta o diagrama de atividades correspondente ao acionamento de garantia pelo cliente final via WhatsApp (UC17). O fluxo inicia-se com a interação do usuário no canal de autoatendimento, onde o sistema valida a vigência das garantias e registra a solicitação de forma automatizada.
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=1.0\textwidth]{img/diagramaatividade2.png}
+	\includegraphics[width=0.95\textwidth]{img/diagramaatividade2.png}
 	\caption{Diagrama de Atividades do Fluxo de Acionar Garantia via WhatsApp (UC17)}
 	\label{fig:diagrama_atividade2}
 \end{figure}
 
 \section{Diagrama de Banco de Dados}
 
-Essa secção vai ter o diagrama e a modelagem do Banco de Dados, o diagrama foi elaborado utilizando a ferramenta draw.io
+A modelagem relacional do banco de dados, elaborada na ferramenta \textit{draw.io} e apresentada na \refFig{fig:diagrama_bd}, foi estruturada para suportar uma arquitetura multiempresa (\textit{multi-tenant}) com isolamento lógico por chave estrangeira. Todas as tabelas de negócio possuem vínculo direto com a entidade \texttt{empresas} por meio do identificador \texttt{empresa\_id}, assegurando que as consultas e operações permaneçam estritamente segregadas entre diferentes locatários (RNF03). Abaixo, descreve-se a responsabilidade de cada tabela que compõe o modelo:
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.95\textwidth]{img/diagramabd.png}
+	\includegraphics[width=1.0\textwidth]{img/diagramabd.png}
 	\caption{Diagrama de Banco de Dados}
 	\label{fig:diagrama_bd}
 \end{figure}
@@ -813,12 +820,11 @@ Essa secção vai ter o diagrama e a modelagem do Banco de Dados, o diagrama foi
 
 \section{Protótipos}
 
-Essa secção vai ter os protótipos da interfaces do Sistema
+Com o objetivo de validar a usabilidade, a organização visual e a clareza dos fluxos operacionais antes da etapa de codificação, foram elaborados protótipos de baixa fidelidade das principais interfaces do sistema. As telas foram projetadas priorizando a baixa complexidade de uso para pequenos varejistas, mantendo um menu lateral fixo de navegação e formulários objetivos.
 
-\vspace{\baselineskip}
-\noindent\textbf{Dashboard}
 
-Esse painel é o Dashboard, tela inicial para a qual o usuário é redirecionado após a autenticação no sistema.
+\subsection*{Dashboard}
+A \refFig{fig:prototipo_dashboard} apresenta a tela inicial (\textit{Dashboard}), exibida imediatamente após a autenticação do usuário. Nela são consolidados os indicadores operacionais em tempo real; total de chamados abertos, garantias próximas do vencimento nos próximos 30 dias, taxa de aprovação de acionamentos e atendimentos transferidos do bot para operadores humanos, além de uma listagem rápida com as garantias a vencer.
 
 \begin{figure}[H]
 	\centering
@@ -827,8 +833,8 @@ Esse painel é o Dashboard, tela inicial para a qual o usuário é redirecionado
 	\label{fig:prototipo_dashboard}
 \end{figure}
 
-\vspace{\baselineskip}
-\noindent\textbf{Clientes}
+\subsection*{Clientes}
+Na tela de gerenciamento de clientes (\refFig{fig:prototipo_clientes}), o operador dispõe de uma barra de busca parametrizada por nome, CPF/CNPJ ou telefone, acompanhada da listagem de registros com indicador de status e de um formulário unificado para cadastro, edição e inativação lógica, preservando a integridade do histórico de vendas.
 
 \begin{figure}[H]
 	\centering
@@ -837,8 +843,8 @@ Esse painel é o Dashboard, tela inicial para a qual o usuário é redirecionado
 	\label{fig:prototipo_clientes}
 \end{figure}
 
-\vspace{\baselineskip}
-\noindent\textbf{Produtos}
+\subsection*{Produtos}
+A interface de produtos (\refFig{fig:prototipo_produtos}) centraliza o catálogo de itens comercializados pela empresa, permitindo parametrizar o código SKU, fornecedor, preço base, classificação do bem (durável ou não durável para definição da garantia legal de 90 ou 30 dias), prazo de garantia contratual em meses e elegibilidade para garantia estendida.
 
 \begin{figure}[H]
 	\centering
@@ -847,8 +853,8 @@ Esse painel é o Dashboard, tela inicial para a qual o usuário é redirecionado
 	\label{fig:prototipo_produtos}
 \end{figure}
 
-\vspace{\baselineskip}
-\noindent\textbf{Acionamentos}
+\subsection*{Acionamentos}
+A tela de abertura de acionamentos (\refFig{fig:prototipo__acionamentos}) permite localizar a venda do cliente por nome, CPF/CNPJ ou número da nota fiscal, exibindo visualmente a vigência de cada modalidade de garantia (legal, contratual e estendida). O sistema bloqueia automaticamente a seleção de itens com todas as garantias expiradas (RN04) e, ao confirmar a abertura, gera o protocolo e dispara a notificação via WhatsApp.
 
 \begin{figure}[H]
 	\centering
@@ -857,8 +863,8 @@ Esse painel é o Dashboard, tela inicial para a qual o usuário é redirecionado
 	\label{fig:prototipo__acionamentos}
 \end{figure}
 
-\vspace{\baselineskip}
-\noindent\textbf{Usuários}
+\subsection*{Usuários}
+Restrita ao perfil Administrador (RN05), a tela de gerenciamento de usuários (\refFig{fig:prototipo__usuarios}) exibe os colaboradores vinculados exclusivamente à empresa ativa, permitindo cadastrar novos operadores ou administradores e realizar a inativação de contas, com trava de segurança que impede a inativação do último administrador ativo.
 
 \begin{figure}[H]
 	\centering

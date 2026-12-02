@@ -6,18 +6,38 @@ Tradicionalmente, nas pequenas empresas, o controle de garantias ainda é conduz
 
 A informatização do controle de garantias oferece uma série de vantagens, como agilidade na verificação de prazos, redução de erros de contagem de dias, maior confiabilidade dos registros e facilidade de acesso ao histórico do cliente. Isso não apenas agiliza o atendimento de devoluções, mas também facilita a detecção precoce de possíveis fornecedores com taxas de defeito acima do esperado, minimizando prejuízos operacionais.
 
-Atualmente, o mercado brasileiro oferece diferentes camadas de solução para esse problema, mas nenhuma delas atende de forma direta o recorte proposto neste trabalho. De um lado, Sistemas de Gestão Empresarial (ERPs) generalistas voltados ao varejo tratam a garantia, quando muito, como um recurso secundário, embutido em dezenas de outros módulos complexos, como controle de estoque, emissão fiscal e vendas multicanal, o que exige do pequeno empreendedor a contratação de um sistema muito mais amplo e custoso do que sua necessidade real. De outro lado, já existem sistemas de gestão voltados especificamente a assistências técnicas e lojistas de nicho, como AssistênciaPro, StoreBrasil e Andra ERP, que incluem o controle de garantia entre suas funcionalidades. Ainda assim, mesmo essas soluções mais próximas do público-alvo deste trabalho tratam a garantia como um módulo dentro de uma suíte maior, que engloba ordem de serviço, estoque, PDV, comissionamento e financeiro. Do lado do consumidor final, já existem aplicativos voltados ao armazenamento de notas fiscais e alertas de vencimento. Entretanto, não foi identificada uma ferramenta de baixa complexidade voltada especificamente ao lojista para o gerenciamento exclusivo de garantias, ou seja, dissociada da contratação de um sistema mais amplo de gestão comercial ou de ordens de serviço.
+Atualmente, o mercado brasileiro oferece diferentes camadas de solução para esse problema, mas nenhuma delas atende de forma direta o recorte proposto neste trabalho. De um lado, Sistemas de Gestão Empresarial (ERPs) generalistas voltados ao varejo tratam a garantia, quando muito, como um recurso secundário, embutido em dezenas de outros módulos complexos, como controle de estoque, emissão fiscal e vendas multicanal, o que exige do pequeno empreendedor a contratação de um sistema muito mais amplo e custoso do que sua necessidade real. De outro lado, existem sistemas de gestão voltados especificamente a assistências técnicas e lojistas de nicho, como o Andra ERP \citep{andrasistemas2026} e o sistema SCAT da Storebrasil \citep{storebrasil2026}, que incluem o controle de garantia entre suas funcionalidades. Ainda assim, mesmo essas soluções mais próximas do público-alvo deste trabalho tratam a garantia como um recurso atrelado a uma suíte maior, que engloba ordem de serviço, estoque, comissionamento e financeiro. Do lado do consumidor final, existem aplicativos voltados ao armazenamento de notas fiscais e alertas de vencimento, mas que não atendem à gestão operacional do lojista.
 
-Diante desse cenário, o projeto em questão propõe o desenvolvimento de um sistema web no modelo SaaS (Software as a Service) com arquitetura multiempresa (multi-tenant) dedicado exclusivamente ao controle de garantias de produtos. A ideia central é fornecer uma plataforma centralizada e de baixa complexidade, permitindo que diferentes pequenos negócios utilizem a mesma infraestrutura de forma isolada para cadastrar seus produtos, clientes e gerenciar o fluxo de acionamento de garantias. Ao contrário dos ERPs generalistas e dos sistemas de nicho voltados à gestão ampla de assistências técnicas, o sistema proposto não exige do usuário a adoção de módulos de estoque, PDV ou ordem de serviço que não sejam de seu interesse, concentrando-se exclusivamente na necessidade específica do controle de garantias.
+Para evidenciar o posicionamento da solução diante das alternativas de mercado analisadas, a \refTab{tab:comparativo-sistemas} apresenta um comparativo funcional entre os dois sistemas de nicho citados e a plataforma proposta neste trabalho.
+
+\begin{table}[htb]
+	\centering
+	\caption{Comparativo funcional entre sistemas analisados e a solução proposta}
+	\label{tab:comparativo-sistemas}
+	\small
+	\renewcommand{\arraystretch}{1.35}
+	\begin{tabular}{|p{4.8cm}|p{3.3cm}|p{3.5cm}|p{2.4cm}|}
+		\hline
+		\textbf{Critério Avaliado} & \textbf{Andra ERP \citep{andrasistemas2026}} & \textbf{Storebrasil SCAT \citep{storebrasil2026}} & \textbf{Sistema Proposto} \\ \hline
+		Foco exclusivo em controle de garantias & Não (suíte completa) & Não (suíte completa) & \textbf{Sim} \\ \hline
+		Módulo de Ordem de Serviço / Estoque integrado & Sim & Sim & \textbf{Não} \\ \hline
+		Cálculo automático no ato da venda (Legal, Contratual e Estendida) & Parcial (pós-serviço) & Parcial (fabricante, serviço e estendida) & \textbf{Sim} \\ \hline
+		Arquitetura Web Micro-SaaS Multi-Tenant & Parcial (Web / multiempresa) & Não especificado & \textbf{Sim} \\ \hline
+		Bot de autoatendimento e alertas via WhatsApp & Não especificado & Não especificado & \textbf{Sim (nativo)} \\ \hline
+		Link público com \textit{token} para rastreio pelo cliente & Não & Não & \textbf{Sim} \\ \hline
+	\end{tabular}
+\end{table}
+
+Diante desse cenário, o projeto propõe o desenvolvimento de um sistema web no modelo Micro-SaaS (\textit{Software as a Service}) com arquitetura multiempresa (\textit{multi-tenant}) dedicado exclusivamente ao controle de garantias de produtos. A ideia central é fornecer uma plataforma centralizada e de baixa complexidade, permitindo que diferentes pequenos negócios utilizem a mesma infraestrutura de forma isolada para cadastrar seus produtos, clientes e gerenciar o fluxo de acionamento de garantias, sem exigir a adoção de módulos de estoque ou ordem de serviço. Além disso, a solução incorpora recursos de automação voltados à experiência do consumidor final, como o disparo ativo de notificações e um bot de autoatendimento via API do WhatsApp, bem como a geração de um link público com \textit{token} único para acompanhamento em tempo real do chamado, sem exigir cadastro prévio do cliente.
 
 O objetivo geral deste trabalho é desenvolver um sistema para o controle de garantias em formato SaaS, proporcionando centralização das informações e automação do acompanhamento de prazos legais, contratuais e estendidos. Para alcançar esse objetivo, foram definidos os seguintes objetivos específicos:
 
 \begin{itemize}
-	\item Levantar requisitos funcionais e não funcionais com base na legislação e em sistemas semelhantes já existentes no mercado;
-	\item Modelar e implementar um banco de dados relacional com suporte à arquitetura multi-tenant, contemplando entidades como Empresa, Cliente, Produto, Venda e Garantia;
+	\item Levantar requisitos funcionais e não funcionais com base na legislação \citep{Brasilcdc} e em sistemas semelhantes já existentes no mercado;
+	\item Modelar e implementar um banco de dados relacional com suporte à arquitetura \textit{multi-tenant}, contemplando entidades como Empresa, Cliente, Produto, Venda e Garantia;
 	\item Implementar o cálculo automático dos prazos de garantia a partir da data de venda e do tipo de produto;
-	\item Desenvolver um módulo de abertura e acompanhamento de chamados de acionamento de garantia, com fluxo de status;
-	\item Implementar notificações de vencimento de garantia para a empresa;
+	\item Desenvolver um módulo de abertura e acompanhamento de chamados de acionamento de garantia, com fluxo de status e link público de rastreio;
+	\item Implementar notificações automatizadas e bot de autoatendimento via API do WhatsApp para alertas de vencimento e andamento de chamados;
 	\item Gerar relatórios gerenciais, incluindo indicadores de garantias por período e por fornecedor.
 \end{itemize}
 
